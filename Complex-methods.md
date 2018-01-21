@@ -1,5 +1,13 @@
 The more complex method in that application is the method por assign a new engineer to the calendar and accomplish the 3 business rules requireds. I attach here the code and I am going to comment the code.
 
+The first that I have in the method is looking for the first free date, that is becouse user don't select the date, the system will have to find the first free date after current date.
+
+```c#
+DateTime firstFreeDate = getFirstFreeDate();
+```
+
+**Complete method code**
+
 ```c#
         /// <summary>
         /// Insert in Database a random engineer in the free shift
